@@ -1326,100 +1326,100 @@
   resolved "https://registry.yarnpkg.com/@simple-dom/interface/-/interface-1.4.0.tgz#e8feea579232017f89b0138e2726facda6fbb71f"
   integrity sha512-l5qumKFWU0S+4ZzMaLXFU8tQZsicHEMEyAxI5kDFGhJsRqDwe0a7/iPA/GdxlGyDKseQQAgIz5kzU7eXTrlSpA==
 
-"@textlint/ast-node-types@16.2.1":
-  version "16.2.1"
-  resolved "https://registry.yarnpkg.com/@textlint/ast-node-types/-/ast-node-types-16.2.1.tgz#efabc5f4e8f685946e5b478af7296a34b9e9a2e8"
-  integrity sha512-8614Vx6XrCitrPkEAZ3BeFze2+Ffn5sc5YO7FFtm/fvwgM3MQsqUotHmKWcRIU72779kguQi8+lMHfIiMURO0Q==
+"@textlint/ast-node-types@16.2.2":
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@textlint/ast-node-types/-/ast-node-types-16.2.2.tgz#a638374432f5ccb70b25e260ba2881a3754e2c86"
+  integrity sha512-NugzXGoWG6VQsd8BFlbkqxuCqwO24IeFJfpTikQHIFmsnnu3j2Twg2bqAEXx57TbkqmO5HN24SrJ0rZEK9bOQg==
 
 "@textlint/ast-node-types@^13.0.5":
   version "13.4.1"
   resolved "https://registry.yarnpkg.com/@textlint/ast-node-types/-/ast-node-types-13.4.1.tgz#00424f7b9bc6fe15cf6a78468ffe1e5d1adce5b2"
   integrity sha512-qrZyhCh8Ekk6nwArx3BROybm9BnX6vF7VcZbijetV/OM3yfS4rTYhoMWISmhVEP2H2re0CtWEyMl/XF+WdvVLQ==
 
-"@textlint/ast-tester@16.2.1":
-  version "16.2.1"
-  resolved "https://registry.yarnpkg.com/@textlint/ast-tester/-/ast-tester-16.2.1.tgz#c4801305cf8aa98740c3401a6fd69b40a1c8bac5"
-  integrity sha512-idmpdMPSjqnn8BF5TTXq8U1Z8byAVwlhr194XiCUmoQOFmLmKZvLjIbt6Iv9Z22T2MQ1B/UmPn6hcXmUpClsNw==
+"@textlint/ast-tester@16.2.2":
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@textlint/ast-tester/-/ast-tester-16.2.2.tgz#5d0d44668f213de0ed79115407a32735fe1281b5"
+  integrity sha512-dqhRVdnb6hRwjA8x4I88i9H1DdfzakQ+1u843sepY0w19gD79X18/WWO01hFLwTkH7STddKAJ/XvY1MFRARrLQ==
   dependencies:
-    "@textlint/ast-node-types" "16.2.1"
+    "@textlint/ast-node-types" "16.2.2"
     debug "^4.4.3"
 
-"@textlint/ast-traverse@16.2.1":
-  version "16.2.1"
-  resolved "https://registry.yarnpkg.com/@textlint/ast-traverse/-/ast-traverse-16.2.1.tgz#85cef5b9afc46c786d2e1826fced4112644e897b"
-  integrity sha512-ZOK75dUztF5felavR6EM3llQCFUs6+t5jvpYo8DczjCjwmukSiNuctdos+znrpE9Jr3g5r3XokJrzSleCtMPgA==
+"@textlint/ast-traverse@16.2.2":
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@textlint/ast-traverse/-/ast-traverse-16.2.2.tgz#d611d14da6fb3c348da5a711474799f4f01503e5"
+  integrity sha512-iS/r1jNcVLtOBJw+kkJsGTYtatVl0T6upr5cX1YxCinduD/Bpc/tyoM2INfHcpYppDtPbpLt6L8HEFrvqIQzGA==
   dependencies:
-    "@textlint/ast-node-types" "16.2.1"
+    "@textlint/ast-node-types" "16.2.2"
 
-"@textlint/feature-flag@16.2.1":
-  version "16.2.1"
-  resolved "https://registry.yarnpkg.com/@textlint/feature-flag/-/feature-flag-16.2.1.tgz#3a6accc7b7f20dc68cd9aac26ca6b52d132154f7"
-  integrity sha512-OFP6+z0RmJ2G58Gn1QgYYba3Hrt4eZCwlhV37r6AAd5mPGD5SsKKqkf7fUT8E3vU7S9M/1VBMerLfQN83udZJA==
+"@textlint/feature-flag@16.2.2":
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@textlint/feature-flag/-/feature-flag-16.2.2.tgz#6a0fccf0ec854c45637edb16569094aaf83060da"
+  integrity sha512-rGApA/brmKmHdSivmc7ej7fzQeFvxLJY2Os2H6OCU6p7CCigwT6oGeyJKFF5HVeGinXpQZ5fT+CVHLOeP95RLw==
 
 "@textlint/kernel@^16.0.0":
-  version "16.2.1"
-  resolved "https://registry.yarnpkg.com/@textlint/kernel/-/kernel-16.2.1.tgz#5a795cc2492fd7df47d15b9f7223c0945fb603be"
-  integrity sha512-tEVy0StHY0MzZbemkFZOQLwLIeAj4T431H4TojPUYzdeTXYc2g1x4mJGWCz0iR8q2ZtfT3fblE7VA+5tqkNxUA==
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@textlint/kernel/-/kernel-16.2.2.tgz#ec2fb2600878c3ab1a2cb0040a459296a9fe25d9"
+  integrity sha512-ZpJEwgfqY9mwMbhmz7FKQ4VYo1ZdmdmV+hcIs5I1X7i9PubKwE/fjkIKgFRONABav4s5lsRH2+wQU1d3cl4lPw==
   dependencies:
-    "@textlint/ast-node-types" "16.2.1"
-    "@textlint/ast-tester" "16.2.1"
-    "@textlint/ast-traverse" "16.2.1"
-    "@textlint/feature-flag" "16.2.1"
-    "@textlint/source-code-fixer" "16.2.1"
-    "@textlint/types" "16.2.1"
-    "@textlint/utils" "16.2.1"
+    "@textlint/ast-node-types" "16.2.2"
+    "@textlint/ast-tester" "16.2.2"
+    "@textlint/ast-traverse" "16.2.2"
+    "@textlint/feature-flag" "16.2.2"
+    "@textlint/source-code-fixer" "16.2.2"
+    "@textlint/types" "16.2.2"
+    "@textlint/utils" "16.2.2"
     debug "^4.4.3"
     fast-equals "^4.0.3"
 
-"@textlint/markdown-to-ast@16.2.1", "@textlint/markdown-to-ast@^16.0.0":
-  version "16.2.1"
-  resolved "https://registry.yarnpkg.com/@textlint/markdown-to-ast/-/markdown-to-ast-16.2.1.tgz#3710b879794ad1c52e59980fe60c3204efd07576"
-  integrity sha512-pwuZzGeu51YntlGG58rzc/7LS14mFq6x8ePKWlgPVrOtzW0deE7Lcdlw1xeE6qBQTIv/5cJyp+SV1bUiGQtAXw==
+"@textlint/markdown-to-ast@16.2.2", "@textlint/markdown-to-ast@^16.0.0":
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@textlint/markdown-to-ast/-/markdown-to-ast-16.2.2.tgz#c95b9446a8c18fdf09c7f8c0986d56c5ac22af09"
+  integrity sha512-wZtYSCZTeXArdm9IqdONuWdvOokhX0K0tjpy6OhbBDt7TbI0S4ejGd9LDlC/5vuzdvyULutihEfqild9fAiiMA==
   dependencies:
-    "@textlint/ast-node-types" "16.2.1"
+    "@textlint/ast-node-types" "16.2.2"
 
-"@textlint/source-code-fixer@16.2.1":
-  version "16.2.1"
-  resolved "https://registry.yarnpkg.com/@textlint/source-code-fixer/-/source-code-fixer-16.2.1.tgz#7520e6a14dbae428552cd1fec7357017b4eb4725"
-  integrity sha512-FWjgUpsdG7HFYDpP//YdZr3Vpb8NJPwH7IXcq5lKWtafjFCBOTEpoQbCy6nnbmFm1bvk5M9TeR5a4CA19hncOQ==
+"@textlint/source-code-fixer@16.2.2":
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@textlint/source-code-fixer/-/source-code-fixer-16.2.2.tgz#8cffb6696ee8e4116e64478f52a7ab3b199b7753"
+  integrity sha512-4PbturIQetvwmjFJap3Mteo7dr1KJ78TfQzeiI8FijM3JjqN++NlS33zzGdS3B0zv8qnC3sN6uJ5+zbsZgaiiA==
   dependencies:
-    "@textlint/types" "16.2.1"
+    "@textlint/types" "16.2.2"
     debug "^4.4.3"
 
-"@textlint/text-to-ast@16.2.1", "@textlint/text-to-ast@^16.0.0":
-  version "16.2.1"
-  resolved "https://registry.yarnpkg.com/@textlint/text-to-ast/-/text-to-ast-16.2.1.tgz#0ee20c35afb74940645546ae1cbc498deb98e905"
-  integrity sha512-0PZNEKevCUyA+qf2Sx7WterVF8dyCUKTc2HdtBOtQNY/jv/R8wUxWbw5Ubk+fVuuqGvSy5st/PAbDDUEA63LUw==
+"@textlint/text-to-ast@16.2.2", "@textlint/text-to-ast@^16.0.0":
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@textlint/text-to-ast/-/text-to-ast-16.2.2.tgz#b903ca2db378f78d3c8657885aba32fde6c3def5"
+  integrity sha512-yfgbfCZXsg1R7RGSNQxj5uxDHPrXGkAEDMpJT9GovziNQ6EXRN0jXxP9xWiYzLD8ZmlvBlCw+m+OAr1Z35m80w==
   dependencies:
-    "@textlint/ast-node-types" "16.2.1"
+    "@textlint/ast-node-types" "16.2.2"
 
 "@textlint/textlint-plugin-markdown@^16.0.0":
-  version "16.2.1"
-  resolved "https://registry.yarnpkg.com/@textlint/textlint-plugin-markdown/-/textlint-plugin-markdown-16.2.1.tgz#90cbcb179ec5b754733aec2426da229d85505fb6"
-  integrity sha512-iXwkl0AXhnzMpT5ycLvuQTkeDnPPypqqhZda/ihUVDz97u+OHPYE4/r8igthX3igOE0uBRKILShvfK1GAZRHGA==
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@textlint/textlint-plugin-markdown/-/textlint-plugin-markdown-16.2.2.tgz#e62eb9957b617725bec256450df768c72d171899"
+  integrity sha512-40VxY0FYjkw+JlXrQW7eF8hblVzL4QyU9r4l0wbBOhDX8jubJsWuuzngKIDRzX3XuUwo7FDPMqeJd+Uo53bwmA==
   dependencies:
-    "@textlint/markdown-to-ast" "16.2.1"
-    "@textlint/types" "16.2.1"
+    "@textlint/markdown-to-ast" "16.2.2"
+    "@textlint/types" "16.2.2"
 
 "@textlint/textlint-plugin-text@^16.0.0":
-  version "16.2.1"
-  resolved "https://registry.yarnpkg.com/@textlint/textlint-plugin-text/-/textlint-plugin-text-16.2.1.tgz#4d8fa1624261481117b9157e88a213bc2664d540"
-  integrity sha512-Z8Z8OSGqCo9dBcI660KjsL4AnpxYrQi+T+bJS8+GtNyNIE4s8Jj1VXWBg/y3YAbUQrL8whG0OX+CHyoteLb/1g==
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@textlint/textlint-plugin-text/-/textlint-plugin-text-16.2.2.tgz#83c38a87532bfd48ec962f232cf213af359ebf2f"
+  integrity sha512-VE+tMey1WQtMqOOi2iH4TaVP4oRBmCO6BNBPwIwbw2JjM1K9yIeh+BaGqr/ejza9N5xTj3UFsIC9Xc14GMmxQw==
   dependencies:
-    "@textlint/text-to-ast" "16.2.1"
-    "@textlint/types" "16.2.1"
+    "@textlint/text-to-ast" "16.2.2"
+    "@textlint/types" "16.2.2"
 
-"@textlint/types@16.2.1":
-  version "16.2.1"
-  resolved "https://registry.yarnpkg.com/@textlint/types/-/types-16.2.1.tgz#b573b6372194ef235d2831d9bc3baaf100fcbc0d"
-  integrity sha512-zdEjnnXH+bLkvKzRI3l/FGe9kyqtzEK+U1jUmBak2pHGP6i+UKEwipvQXlLP8BLNmaBfhxUapkTNx/9DZLdnzQ==
+"@textlint/types@16.2.2":
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@textlint/types/-/types-16.2.2.tgz#028f0a512099cc867410fc1629ca3391e06cfce2"
+  integrity sha512-O+2+YzY6mpVmhW1KWUC2rkoG9ok3fvLm2eHg//zOUh2nGpxtVnsE0iyALWZA8KJ6aynvcn9dvIHoHLD01VR6KQ==
   dependencies:
-    "@textlint/ast-node-types" "16.2.1"
+    "@textlint/ast-node-types" "16.2.2"
 
-"@textlint/utils@16.2.1":
-  version "16.2.1"
-  resolved "https://registry.yarnpkg.com/@textlint/utils/-/utils-16.2.1.tgz#c58cbeed1a1990f86f59fd66ffb42900c2790a97"
-  integrity sha512-OfO3R/evTZEkuT4l2MGb1gdAHqqp69CgmcZDBLPc3knzHiOaOgx22Tjyorbanv/ze+zB9mE1I+Kvrl5NP+enDw==
+"@textlint/utils@16.2.2":
+  version "16.2.2"
+  resolved "https://registry.yarnpkg.com/@textlint/utils/-/utils-16.2.2.tgz#5909d1b7898cb5a2ee646b5ce6d101dd1b676a9a"
+  integrity sha512-H8EUzohM4iCzNdA5NucjhYIWhRq75bjpmEsObooBzh14zTDO/rk7JPGDdtAyILyNzXZ4ONDLw7MvpBkg9jCtyw==
 
 "@types/color-name@^1.1.1":
   version "1.1.1"
